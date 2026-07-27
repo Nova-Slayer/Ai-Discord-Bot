@@ -1,0 +1,15 @@
+{
+  "name": "ai-mode-discord-bot",
+  "version": "1.0.0",
+  "description": "Single-file Discord AI bot with censored/uncensored mode toggle (free AI backends)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "groq-sdk": "^0.7.0",
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5"
+  }
+}
